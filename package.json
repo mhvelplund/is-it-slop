@@ -18,8 +18,8 @@
     "postinstall": "wxt prepare"
   },
   "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "author": "Mads Hvelplund <mhvelplund@users.noreply.github.com>",
+  "license": "MIT",
   "type": "module",
   "dependencies": {
     "@anthropic-ai/sdk": "^0.116.0",

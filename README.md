@@ -33,3 +33,7 @@ to browser APIs.
 This extension calls the Anthropic and OpenAI APIs directly from the browser using your own API key
 (`dangerouslyAllowBrowser: true` on both SDKs). That's safe here because the key is yours, stays in your own browser's
 local storage, and is sent only to the provider you configured — never to any third party or telemetry endpoint.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
